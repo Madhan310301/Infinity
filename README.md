@@ -28,42 +28,4 @@ A luxury furniture showcase platform with a public storefront for customers and 
 └── pnpm-workspace.yaml     # Monorepo configuration
 ```
 
-## Quick Start
 
-### 1. Environment Setup
-Copy `.env.example` to `.env` and set your PostgreSQL connection string:
-```bash
-cp .env.example .env
-```
-
-### 2. Install Dependencies
-```bash
-pnpm install
-```
-
-### 3. Database Schema Push
-Push the database schema to your local or hosted PostgreSQL instance:
-```bash
-pnpm --filter @workspace/db run push
-```
-
-### 4. Development Servers
-
-Run API server (port 8080):
-```bash
-pnpm --filter @workspace/api-server run dev
-```
-
-Run Storefront UI (port 23155):
-```bash
-PORT=23155 BASE_PATH=/ pnpm --filter @workspace/furniture-store run dev
-```
-
-### 5. Build & Typecheck
-```bash
-pnpm run build
-```
-
-## Admin Portal
-Access the admin portal at `/admin/login` on the storefront.
-Auth uses secure HTTP-only session cookies with password verification.
